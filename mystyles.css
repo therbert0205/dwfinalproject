@@ -1,0 +1,66 @@
+@charset "utf-8";
+.container-fluid.py-5 .display-5.fw-bold {
+}
+
+h1 {
+	font-family: 'Eater', serif;
+	font-weight: 400;
+	font-style: normal;	
+}
+ul {
+    padding: 0;
+    list-style-type: none;
+    overflow: hidden;
+    margin: 0;
+    background-color: #fffffff;
+    display: flex;
+    justify-content: center;
+}
+li {
+    float: left;
+}
+li a {
+    color: #000000 ;
+    text-align: center;
+    text-decoration: none;
+    padding-bottom: 14px;
+    padding-left: 25px;
+    padding-right: 25px;
+    display: flex;
+}
+.navbar-nav .nav-link.active {
+    background-color: #B0FE76;
+}
+.active2 {
+	background-color: #C1BDB3;
+}
+
+li a:hover {
+    text-decoration: underline;
+
+}
+.container footer {
+    text-align: center;
+}
+.p-5.mb-0.bg-light.rounded-3.col-xxl-12 .container-fluid.py-5 .col-md-8.fs-4 {
+    font-size: 18px;
+    font-weight: bold;
+}
+.p-5.mb-4.bg-light.rounded-3.col-xxl-12 .container-fluid.py-5 .col-md-8.fs-4 {
+
+}
+.p-5.mb-4.bg-light.rounded-3.col-xxl-12 .container-fluid.py-5 .col-md-8.fs-4 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+
+.card.col-md-4.col-xxl-12 .card-body {
+    position: absolute;
+    top: 35%;
+    color: white;
+}
+
+body form {
+    background-color: #D6DBD2;
+}
